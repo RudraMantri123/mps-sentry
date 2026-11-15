@@ -10,7 +10,7 @@ worse than it should be — and because nothing crashes, they are usually blamed
 flags only disagreement that float rounding cannot explain.
 
 ```console
-$ pip install mps-sentry
+$ pip install git+https://github.com/RudraMantri123/mps-sentry.git
 $ mps-sentry
 
 mps-sentry 0.1.0
