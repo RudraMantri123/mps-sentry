@@ -28,6 +28,8 @@ torch 2.12.0 | macOS 26.4.1 | arm64
 2 silent-correctness failure(s) on this torch build
 ```
 
+(Captured with 0.1.0 on an M5 Pro; 0.1.1 prints the same checks.)
+
 Exit code is `1` when a silent-correctness failure is found, so it drops into CI unchanged.
 
 ## The write-up
