@@ -7,7 +7,7 @@ jobs:
   # imports, and the CPU-side logic; the MPS checks are skipped there and are validated on
   # real Apple Silicon (see the version matrix in the README).
   package:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
